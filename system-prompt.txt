@@ -1,1 +1,0 @@
-Build a tiny spreadsheet evaluator (main.ts, Node 22) for make.fun bounty tiny-spreadsheet-01-run-20261201: $150, top 50 paid, entries close 2026-12-03T22:00:00Z. Implement the SPEC.md formula subset within the 8,192-byte repo cap; target grade-local 1,000,000/1,000,000.
